@@ -1,0 +1,3 @@
+[build]
+  publish = "."
+# Le cache et les en-têtes sont définis dans le fichier _headers.
